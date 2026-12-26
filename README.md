@@ -49,6 +49,6 @@
 
 **Now:** BBR at gVisor's [14 Jan 2027 community meeting](https://github.com/gvisor/gvisor/issues/17679#issuecomment-7334884228) · faster kernel builds · curl `--split` · tmux for Windows on winget
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/aditya-merchant-5499091a9/)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/adios404)
 
 <sub>Counts, stars and states as of 22 Dec 2026. curl, tmux and zsh apply patches themselves, so GitHub shows those pull requests as closed; the commit links show they landed.</sub>
